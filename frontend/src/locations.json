@@ -1,0 +1,212 @@
+[
+  {
+    "id": "1",
+    "title": "Adams Elementary School (PK-6)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.603,
+      "longitude": -116.174
+    },
+    "category": "School"
+  },
+  {
+    "id": "2",
+    "title": "East Junior High School (7–9)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.566,
+      "longitude": -116.1136
+    },
+    "category": "School"
+  },
+  {
+    "id": "3",
+    "title": "Timberline High School (10–12)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.578,
+      "longitude": -116.1745
+    },
+    "category": "School"
+  },
+  {
+    "id": "4",
+    "title": "M & W Market",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6024,
+      "longitude": -116.1728
+    },
+    "category": "Grocery"
+  },
+  {
+    "id": "5",
+    "title": "Albertsons",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6473,
+      "longitude": -116.352
+    },
+    "category": "Grocery"
+  },
+  {
+    "id": "6",
+    "title": "Fork",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6163,
+      "longitude": -116.203
+    },
+    "category": "Restaurant"
+  },
+  {
+    "id": "7",
+    "title": "ÀLAVITA",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6164,
+      "longitude": -116.2033
+    },
+    "category": "Restaurant"
+  },
+  {
+    "id": "8",
+    "title": "The Avery",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6171,
+      "longitude": -116.2062
+    },
+    "category": "Restaurant"
+  },
+  {
+    "id": "9",
+    "title": "Anthony's",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6146,
+      "longitude": -116.2066
+    },
+    "category": "Restaurant"
+  },
+  {
+    "id": "10",
+    "title": "Tupelo Honey",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6157,
+      "longitude": -116.2029
+    },
+    "category": "Restaurant"
+  },
+  {
+    "id": "11",
+    "title": "Kristin Armstrong Municipal Park",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6025,
+      "longitude": -116.1836
+    },
+    "category": "Park"
+  },
+  {
+    "id": "12",
+    "title": "Winstead Park",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6279,
+      "longitude": -116.2578
+    },
+    "category": "Park"
+  },
+  {
+    "id": "13",
+    "title": "Eagle Island State Park",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6858,
+      "longitude": -116.3981
+    },
+    "category": "Park"
+  },
+  {
+    "id": "14",
+    "title": "Champion Park",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6359,
+      "longitude": -116.3626
+    },
+    "category": "Park"
+  },
+  {
+    "id": "15",
+    "title": "Ann Morrison Park",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6108,
+      "longitude": -116.2205
+    },
+    "category": "Park"
+  },
+  {
+    "id": "16",
+    "title": "St. Luke's Boise Medical Center",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6127,
+      "longitude": -116.1924
+    },
+    "category": "Medical"
+  },
+  {
+    "id": "17",
+    "title": "Saint Alphonsus Urgent Care (West Emerald)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6113,
+      "longitude": -116.2564
+    },
+    "category": "Medical"
+  },
+  {
+    "id": "18",
+    "title": "St. Luke’s Clinic – Park Blvd (Internal Medicine)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6031,
+      "longitude": -116.1877
+    },
+    "category": "Medical"
+  },
+  {
+    "id": "19",
+    "title": "TRHS (Trinity Health)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6196,
+      "longitude": -116.2172
+    },
+    "category": "Medical"
+  },
+  {
+    "id": "20",
+    "title": "Boise Towne Square Mall",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6073,
+      "longitude": -116.2789
+    },
+    "category": "Shop"
+  },
+  {
+    "id": "21",
+    "title": "Boise Towne Plaza (Nordstrom Rack, Old Navy, Ulta, Dave & Buster’s, PetSmart)",
+    "neighborhood": "Blackhawk",
+    "coordinates": {
+      "latitude": 43.6097,
+      "longitude": -116.283
+    },
+    "category": "Shop"
+  }
+]
